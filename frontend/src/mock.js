@@ -78,24 +78,24 @@ export const mockPosts = [
 export const mockConnections = [
   {
     id: "1",
-    name: "Lisa Wang",
-    title: "Software Engineer at Meta",
+    name: "Ananya Singh",
+    title: "Marketing Intern at Swiggy",
     avatar: "https://images.unsplash.com/photo-1517841905240-472988babdf9?w=150&h=150&fit=crop&crop=face",
-    mutualConnections: 12
-  },
-  {
-    id: "2",
-    name: "Alex Johnson",
-    title: "Product Designer at Airbnb",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
     mutualConnections: 8
   },
   {
+    id: "2",
+    name: "Vikram Joshi",
+    title: "Frontend Intern at Razorpay",
+    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150&h=150&fit=crop&crop=face",
+    mutualConnections: 12
+  },
+  {
     id: "3",
-    name: "Rachel Green",
-    title: "Marketing Manager at Spotify",
+    name: "Riya Agarwal",
+    title: "Content Intern at BYJU'S",
     avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&h=150&fit=crop&crop=face",
-    mutualConnections: 15
+    mutualConnections: 6
   }
 ];
 
