@@ -14,63 +14,63 @@ export const mockPosts = [
   {
     id: "1",
     author: {
-      name: "Sarah Chen",
-      title: "Product Manager at Google",
+      name: "Priya Sharma",
+      title: "Product Intern at Flipkart",
       avatar: "https://images.unsplash.com/photo-1494790108755-2616b612b77c?w=150&h=150&fit=crop&crop=face",
-      company: "Google"
+      company: "Flipkart"
     },
-    content: "Just launched our new AI-powered feature! Excited to see how it impacts user engagement. The journey from concept to production was incredible - learned so much about machine learning integration.",
+    content: "Just completed my first month as a Product Intern at Flipkart! 🚀 The learning curve has been incredible - from market research to feature planning. Grateful for the mentorship and hands-on experience. #InternshipLife #ProductManagement #FlipkartIntern",
     image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=500&h=300&fit=crop",
     timestamp: "2h",
-    likes: 142,
-    comments: 23,
-    shares: 8,
+    likes: 89,
+    comments: 15,
+    shares: 4,
     liked: false
   },
   {
     id: "2",
     author: {
-      name: "Mike Rodriguez",
-      title: "Engineering Manager at Microsoft",
+      name: "Rahul Kumar",
+      title: "Software Development Intern at Zomato",
       avatar: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop&crop=face",
-      company: "Microsoft"
+      company: "Zomato"
     },
-    content: "Reflecting on 10 years in tech leadership. Key lessons learned:\n\n1. Empathy is your superpower\n2. Clear communication prevents 80% of problems\n3. Invest in your team's growth\n4. Embrace failure as learning\n\nWhat lessons have shaped your career? #leadership #tech",
-    timestamp: "4h",
-    likes: 89,
-    comments: 31,
+    content: "Key lessons from my internship journey so far:\n\n1. Don't be afraid to ask questions 🤔\n2. Take initiative on small projects 💪\n3. Network with other interns and full-time employees 🤝\n4. Document your learnings daily 📝\n\nWhat internship tips would you add? #InternTips #TechCareer",
+    timestamp: "5h",
+    likes: 156,
+    comments: 28,
     shares: 12,
     liked: true
   },
   {
     id: "3",
     author: {
-      name: "Emma Thompson",
-      title: "UX Designer at Adobe",
+      name: "Sneha Gupta",
+      title: "Design Intern at Paytm",
       avatar: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop&crop=face",
-      company: "Adobe"
+      company: "Paytm"
     },
-    content: "Design thinking workshop with our team today! Amazing to see how diverse perspectives lead to innovative solutions. User research never lies - sometimes the simplest solution is the best one.",
+    content: "Excited to share my latest UI/UX project from my internship! 🎨 Working on improving the user onboarding flow has taught me so much about user psychology and design thinking. Special thanks to my mentor for the constant guidance! #UIUXDesign #Internship",
     image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500&h=300&fit=crop",
-    timestamp: "6h",
-    likes: 76,
-    comments: 18,
-    shares: 5,
+    timestamp: "8h",
+    likes: 67,
+    comments: 12,
+    shares: 3,
     liked: false
   },
   {
     id: "4",
     author: {
-      name: "David Park",
-      title: "Data Scientist at Netflix",
+      name: "Karthik Reddy",
+      title: "Data Science Intern at Ola",
       avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
-      company: "Netflix"
+      company: "Ola"
     },
-    content: "Fascinating insights from our latest recommendation algorithm improvements. A/B testing showed 15% increase in user engagement! Data science in streaming is incredibly rewarding. #datascience #netflix",
-    timestamp: "8h",
-    likes: 203,
-    comments: 42,
-    shares: 28,
+    content: "Mind-blown by the power of machine learning in real-world applications! 🤯 My current project involves optimizing ride allocation algorithms. The impact on efficiency is incredible. Data science internships are the best way to bridge theory and practice! #DataScience #MachineLearning #OlaIntern",
+    timestamp: "1d",
+    likes: 134,
+    comments: 22,
+    shares: 18,
     liked: true
   }
 ];
