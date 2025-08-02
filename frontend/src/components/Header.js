@@ -228,8 +228,10 @@ const Header = () => {
                         ? "text-purple-600 bg-purple-50" 
                         : "text-gray-600 hover:bg-gray-50"
                     }`}
-                    onClick={() => setMobileMenuOpen(false)}
                   >
+                    <item.icon className="h-5 w-5 mb-1" />
+                    <span className="text-xs">{item.label}</span>
+                  </button>
                     <item.icon className="h-5 w-5 mb-1" />
                     <span className="text-xs">{item.label}</span>
                   </button>
