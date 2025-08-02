@@ -11,18 +11,83 @@ import {
   DropdownMenuTrigger,
 } from "./ui/dropdown-menu";
 
+import React, { useState } from "react";
+import { Search, MessageCircle, Bell, Home, Users, Briefcase, User, Grid3X3, ChevronDown, Menu, X } from "lucide-react";
+import { useAuth } from "../context/AuthContext";
+import { Button } from "./ui/button";
+import { Input } from "./ui/input";
+import { useNavigate, useLocation } from "react-router-dom";
+import AuthModal from "./AuthModal";
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from "./ui/dropdown-menu";
+
 const Header = () => {
-  const { user, logout } = useAuth();
+  const { user, logout, login } = useAuth();
   const [searchQuery, setSearchQuery] = useState("");
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [authModalOpen, setAuthModalOpen] = useState(false);
+  const navigate = useNavigate();
+  const location = useLocation();
 
   const navigationItems = [
-    { icon: Home, label: "Home", active: true },
-    { icon: Users, label: "Network" },
-    { icon: Briefcase, label: "Internships" },
-    { icon: MessageCircle, label: "Messages" },
-    { icon: Bell, label: "Notifications" },
+    { icon: Home, label: "Home", path: "/", active: location.pathname === "/" },
+    { icon: Users, label: "Network", path: "/network", active: location.pathname === "/network" },
+    { icon: Briefcase, label: "Internships", path: "/internships", active: location.pathname === "/internships" },
+    { icon: MessageCircle, label: "Messages", path: "/messages", active: location.pathname === "/messages" },
+    { icon: Bell, label: "Notifications", path: "/notifications", active: location.pathname === "/notifications" },
   ];
+
+  const handleNavigation = (path) => {
+    navigate(path);
+    setMobileMenuOpen(false);
+  };
+
+  const handleLogin = (userData) => {
+    login(userData);
+    setAuthModalOpen(false);
+  };
+
+  if (!user) {
+    return (
+      <>
+        <header className="bg-white shadow-lg border-b sticky top-0 z-50">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex items-center justify-between h-14 lg:h-16">
+              <div className="text-2xl sm:text-3xl font-bold bg-gradient-to-r from-purple-600 to-pink-600 bg-clip-text text-transparent">
+                iw
+              </div>
+              <div className="flex items-center space-x-4">
+                <Button 
+                  variant="outline" 
+                  onClick={() => setAuthModalOpen(true)}
+                  className="border-purple-200 text-purple-600 hover:bg-purple-50"
+                >
+                  Sign In
+                </Button>
+                <Button 
+                  onClick={() => setAuthModalOpen(true)}
+                  className="bg-gradient-to-r from-purple-600 to-pink-600 hover:from-purple-700 hover:to-pink-700"
+                >
+                  Join Now
+                </Button>
+              </div>
+            </div>
+          </div>
+        </header>
+        
+        <AuthModal 
+          isOpen={authModalOpen} 
+          onClose={() => setAuthModalOpen(false)}
+          onLogin={handleLogin}
+        />
+      </>
+    );
+  }
 
   return (
     <header className="bg-white shadow-lg border-b sticky top-0 z-50">
