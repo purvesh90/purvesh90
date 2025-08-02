@@ -1,12 +1,12 @@
 export const mockUser = {
   id: "1",
-  name: "John Anderson",
-  title: "Senior Software Engineer",
-  company: "Tech Solutions Inc.",
-  location: "San Francisco, CA",
+  name: "Arjun Patel",
+  title: "Computer Science Student",
+  company: "IIT Delhi",
+  location: "Delhi, India",
   avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
-  connections: 500,
-  followers: 1200,
+  connections: 250,
+  followers: 680,
   backgroundImage: "https://images.unsplash.com/photo-1557804506-669a67965ba0?w=800&h=200&fit=crop"
 };
 
