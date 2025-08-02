@@ -3,19 +3,6 @@ import { Search, MessageCircle, Bell, Home, Users, Briefcase, User, Grid3X3, Che
 import { useAuth } from "../context/AuthContext";
 import { Button } from "./ui/button";
 import { Input } from "./ui/input";
-import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuSeparator,
-  DropdownMenuTrigger,
-} from "./ui/dropdown-menu";
-
-import React, { useState } from "react";
-import { Search, MessageCircle, Bell, Home, Users, Briefcase, User, Grid3X3, ChevronDown, Menu, X } from "lucide-react";
-import { useAuth } from "../context/AuthContext";
-import { Button } from "./ui/button";
-import { Input } from "./ui/input";
 import { useNavigate, useLocation } from "react-router-dom";
 import AuthModal from "./AuthModal";
 import {
