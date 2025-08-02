@@ -49,7 +49,7 @@ const HomePage = () => {
         <div className="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t shadow-lg z-40">
           <div className="grid grid-cols-4 px-4 py-2">
             <button 
-              onClick={() => window.location.href = '/'}
+              onClick={() => navigate('/')}
               className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
             >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
@@ -58,7 +58,7 @@ const HomePage = () => {
               <span>Home</span>
             </button>
             <button 
-              onClick={() => window.location.href = '/network'}
+              onClick={() => navigate('/network')}
               className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
             >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
@@ -67,7 +67,7 @@ const HomePage = () => {
               <span>Network</span>
             </button>
             <button 
-              onClick={() => window.location.href = '/internships'}
+              onClick={() => navigate('/internships')}
               className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
             >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
@@ -76,7 +76,7 @@ const HomePage = () => {
               <span>Internships</span>
             </button>
             <button 
-              onClick={() => window.location.href = '/skills'}
+              onClick={() => navigate('/skills')}
               className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
             >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
