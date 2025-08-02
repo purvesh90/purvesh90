@@ -68,7 +68,10 @@ const LeftSidebar = ({ user }) => {
       {/* Quick Links */}
       <Card className="p-4 shadow-lg border-0 bg-white/80 backdrop-blur-sm">
         <div className="space-y-3">
-          <div className="flex items-center space-x-3 text-sm hover:bg-purple-50 p-2 rounded-lg cursor-pointer transition-all group">
+          <div 
+            onClick={() => navigate('/network')}
+            className="flex items-center space-x-3 text-sm hover:bg-purple-50 p-2 rounded-lg cursor-pointer transition-all group"
+          >
             <Users className="h-4 w-4 text-gray-600 group-hover:text-purple-600" />
             <span className="text-gray-700 group-hover:text-purple-600 font-medium">My Network</span>
           </div>
