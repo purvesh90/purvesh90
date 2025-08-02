@@ -123,29 +123,29 @@ export const mockCompanies = [
 export const mockNews = [
   {
     id: "1",
-    title: "AI companies see record funding in Q4",
-    source: "TechCrunch",
+    title: "Internship programs see record applications in 2024",
+    source: "InternwalaNews",
     time: "2h ago",
-    readers: "12,453"
+    readers: "8,453"
   },
   {
     id: "2",
-    title: "Remote work trends shaping 2024",
-    source: "Harvard Business Review",
+    title: "Remote internships become the new normal",
+    source: "CareerInsights",
     time: "4h ago",
-    readers: "8,921"
+    readers: "12,921"
   },
   {
     id: "3",
-    title: "Cybersecurity skills gap widens",
-    source: "WSJ",
+    title: "Top skills companies look for in interns",
+    source: "TechRecruiters",
     time: "6h ago",
     readers: "15,632"
   },
   {
     id: "4",
-    title: "Green tech investments surge",
-    source: "Bloomberg",
+    title: "How to make your internship application stand out",
+    source: "StudentSuccess",
     time: "8h ago",
     readers: "9,847"
   }
