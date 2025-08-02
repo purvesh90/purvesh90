@@ -178,6 +178,7 @@ const Header = () => {
                 </DropdownMenuTrigger>
                 <DropdownMenuContent align="end">
                   <DropdownMenuItem>Internwala Learning</DropdownMenuItem>
+                  <DropdownMenuItem onClick={() => navigate('/skills')}>Skills & Roadmaps</DropdownMenuItem>
                   <DropdownMenuItem>Post Internship</DropdownMenuItem>
                   <DropdownMenuItem>Company Pages</DropdownMenuItem>
                   <DropdownMenuItem>Advertise</DropdownMenuItem>
