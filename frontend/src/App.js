@@ -2,6 +2,9 @@ import React from "react";
 import "./App.css";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import HomePage from "./pages/HomePage";
+import SkillsPage from "./pages/SkillsPage";
+import NetworkPage from "./pages/NetworkPage";
+import InternshipsPage from "./pages/InternshipsPage";
 import { AuthProvider } from "./context/AuthContext";
 
 function App() {
@@ -11,6 +14,9 @@ function App() {
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<HomePage />} />
+            <Route path="/skills" element={<SkillsPage />} />
+            <Route path="/network" element={<NetworkPage />} />
+            <Route path="/internships" element={<InternshipsPage />} />
           </Routes>
         </BrowserRouter>
       </div>
