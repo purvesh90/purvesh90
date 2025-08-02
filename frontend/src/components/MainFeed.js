@@ -4,6 +4,7 @@ import { Button } from "./ui/button";
 import { Textarea } from "./ui/textarea";
 import { useAuth } from "../context/AuthContext";
 import { mockPosts } from "../mock";
+import { useNavigate } from "react-router-dom";
 import { 
   Image, 
   Video, 
@@ -21,6 +22,7 @@ import {
 
 const MainFeed = () => {
   const { user } = useAuth();
+  const navigate = useNavigate();
   const [posts, setPosts] = useState(mockPosts);
   const [newPost, setNewPost] = useState("");
 
