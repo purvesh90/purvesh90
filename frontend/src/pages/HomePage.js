@@ -46,29 +46,41 @@ const HomePage = () => {
         {/* Mobile-only bottom navigation for quick access to sidebars */}
         <div className="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t shadow-lg z-40">
           <div className="grid grid-cols-4 px-4 py-2">
-            <button className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600">
+            <button 
+              onClick={() => window.location.href = '/'}
+              className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
+            >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
-                <span className="text-purple-600 text-xs font-bold">P</span>
+                <span className="text-purple-600 text-xs font-bold">H</span>
               </div>
-              <span>Profile</span>
+              <span>Home</span>
             </button>
-            <button className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600">
+            <button 
+              onClick={() => window.location.href = '/network'}
+              className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
+            >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
                 <span className="text-purple-600 text-xs font-bold">N</span>
               </div>
               <span>Network</span>
             </button>
-            <button className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600">
+            <button 
+              onClick={() => window.location.href = '/internships'}
+              className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
+            >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
                 <span className="text-purple-600 text-xs font-bold">I</span>
               </div>
               <span>Internships</span>
             </button>
-            <button className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600">
+            <button 
+              onClick={() => window.location.href = '/skills'}
+              className="flex flex-col items-center py-2 text-xs text-gray-600 hover:text-purple-600"
+            >
               <div className="h-6 w-6 bg-purple-100 rounded-full flex items-center justify-center mb-1">
                 <span className="text-purple-600 text-xs font-bold">S</span>
               </div>
-              <span>Saved</span>
+              <span>Skills</span>
             </button>
           </div>
         </div>
