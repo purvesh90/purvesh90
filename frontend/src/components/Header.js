@@ -232,7 +232,8 @@ const Header = () => {
                 {navigationItems.map((item, index) => (
                   <button
                     key={index}
-                    className={`flex flex-col items-center p-2 text-xs hover:text-purple-600 transition-colors rounded-lg ${
+                    onClick={() => handleNavigation(item.path)}
+                    className={`flex flex-col items-center py-2 text-xs hover:text-purple-600 transition-colors rounded-lg ${
                       item.active 
                         ? "text-purple-600 bg-purple-50" 
                         : "text-gray-600 hover:bg-gray-50"
