@@ -2,8 +2,10 @@ import React from "react";
 import { Card } from "./ui/card";
 import { Button } from "./ui/button";
 import { Bookmark, Users, Eye, TrendingUp } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const LeftSidebar = ({ user }) => {
+  const navigate = useNavigate();
   return (
     <div className="space-y-4">
       {/* User Profile Card */}
