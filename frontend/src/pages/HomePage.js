@@ -4,9 +4,11 @@ import LeftSidebar from "../components/LeftSidebar";
 import MainFeed from "../components/MainFeed";
 import RightSidebar from "../components/RightSidebar";
 import { useAuth } from "../context/AuthContext";
+import { useNavigate } from "react-router-dom";
 
 const HomePage = () => {
   const { user, loading } = useAuth();
+  const navigate = useNavigate();
 
   if (loading) {
     return (
