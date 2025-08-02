@@ -63,11 +63,19 @@ const MainFeed = () => {
         <Card className="p-4 shadow-lg border-0 bg-white/90 backdrop-blur-sm">
           <h3 className="font-medium text-gray-900 mb-3">Quick Actions</h3>
           <div className="grid grid-cols-2 gap-3">
-            <Button variant="outline" className="border-purple-200 text-purple-600 hover:bg-purple-50">
+            <Button 
+              variant="outline" 
+              className="border-purple-200 text-purple-600 hover:bg-purple-50"
+              onClick={() => navigate('/internships')}
+            >
               <Briefcase className="h-4 w-4 mr-2" />
               Find Internships
             </Button>
-            <Button variant="outline" className="border-purple-200 text-purple-600 hover:bg-purple-50">
+            <Button 
+              variant="outline" 
+              className="border-purple-200 text-purple-600 hover:bg-purple-50"
+              onClick={() => navigate('/skills')}
+            >
               <Plus className="h-4 w-4 mr-2" />
               Add Skills
             </Button>
