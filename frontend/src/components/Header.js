@@ -153,6 +153,7 @@ const Header = () => {
                     </div>
                   </DropdownMenuItem>
                   <DropdownMenuSeparator />
+                  <DropdownMenuItem onClick={() => navigate('/skills')}>Skills & Roadmaps</DropdownMenuItem>
                   <DropdownMenuItem>View Profile</DropdownMenuItem>
                   <DropdownMenuItem>Settings & Privacy</DropdownMenuItem>
                   <DropdownMenuItem>Help</DropdownMenuItem>
