@@ -3,8 +3,10 @@ import { Card } from "./ui/card";
 import { Button } from "./ui/button";
 import { mockConnections, mockCompanies, mockNews } from "../mock";
 import { Plus, X, Info, ChevronRight, TrendingUp, Users, Building2 } from "lucide-react";
+import { useNavigate } from "react-router-dom";
 
 const RightSidebar = () => {
+  const navigate = useNavigate();
   return (
     <div className="space-y-4">
       {/* Suggested Connections */}
