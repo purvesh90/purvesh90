@@ -112,9 +112,6 @@ const Header = () => {
                 <item.icon className="h-5 w-5 mb-1" />
                 <span className="hidden xl:block">{item.label}</span>
               </button>
-                <item.icon className="h-5 w-5 mb-1" />
-                <span className="hidden xl:block">{item.label}</span>
-              </button>
             ))}
           </nav>
 
